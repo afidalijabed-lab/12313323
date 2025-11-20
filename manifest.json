@@ -1,0 +1,20 @@
+{
+  "short_name": "Nexus",
+  "name": "Nexus Chat",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/lucide:message-square.svg?color=%2300a884&width=192&height=192",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://api.iconify.design/lucide:message-square.svg?color=%2300a884&width=512&height=512",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#00a884",
+  "background_color": "#ffffff"
+}

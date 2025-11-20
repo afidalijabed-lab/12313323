@@ -1,11 +1,34 @@
-<div align="center">
+# Nexus Chat
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A modern, AI-integrated messaging application built with React and Gemini.
 
-  <h1>Built with AI Studio</h2>
+## How to Deploy
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Option 1: Vercel (Recommended)
+1. Push this code to a GitHub repository.
+2. Go to [Vercel.com](https://vercel.com) and sign up/login.
+3. Click "Add New Project" and select your repository.
+4. Vercel will automatically detect the settings (Vite).
+5. Click **Deploy**.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Option 2: Netlify
+1. Push this code to GitHub.
+2. Go to [Netlify.com](https://netlify.com).
+3. Click "Add new site" -> "Import an existing project".
+4. Select your repository.
+5. Build command: `npm run build`
+6. Publish directory: `dist`
+7. Click **Deploy Site**.
 
-</div>
+### Manual Build
+To run locally:
+```bash
+npm install
+npm run dev
+```
+
+To build for production:
+```bash
+npm run build
+```
+The output will be in the `dist` folder.
